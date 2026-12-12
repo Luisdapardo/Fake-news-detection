@@ -27,3 +27,23 @@ The near-perfect TF-IDF score is flagged in the project as a possible sign of ov
 ## Tools
 
 Python, pandas, scikit-learn, NLP preprocessing
+
+## How to run
+
+Both notebooks download the data themselves from Kaggle with `kagglehub` ("Fake News Detection" by B. Jikadara, a copy of the ISOT dataset, CC BY 4.0), so no local files are needed.
+
+**Google Colab (no installation):**
+
+- Writing style model: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/Fake-news-detection/blob/main/Writing%20style-Fake%20news%20detector%20Luis%20David%20Pardo%20Pedraza.ipynb)
+- Word importance model: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/Fake-news-detection/blob/main/Word%20importance-Fake%20news%20detector%20Luis%20David%20Pardo%20Pedraza.ipynb)
+
+Open a notebook and choose Runtime → Run all. The first cell installs the packages the notebook needs. In the word importance notebook the hyperparameter search is optional (`RUN_SEARCH = False` by default) because it takes about 5 hours on free Colab; the final model uses the hyperparameters found by the original search.
+
+**Locally:**
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Tested from a fresh Colab session on 12 December 2026: same data and split. With newer library versions (mainly XGBoost) the test F1 was 92.56% (writing style) and 99.87% (word importance), compared with 92.37% and 99.85% in the original run.
