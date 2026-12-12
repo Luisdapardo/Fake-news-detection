@@ -2,6 +2,8 @@
 
 Final project of my M.Sc. in Data Science, AI & Digital Business (March 2025).
 
+**Full write-up:** [Writing style vs. word importance in fake news detection (paper, PDF)](./Writing%20Style%20vs%20Word%20Importance_Fake%20News_NLP%20project.pdf). It explains the methodology, results and business implications in detail; the results below are the ones reported in the paper.
+
 ## Question
 
 Can a handful of writing-style features detect fake news almost as well as a full word-based model?
